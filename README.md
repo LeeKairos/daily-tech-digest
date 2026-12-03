@@ -46,6 +46,7 @@ A daily tech briefing in Chinese: 120 items in 12 sections every morning, each l
 
 ## 往期简报
 
+- [2026-12-03](digest-2026-12-03.md)
 - [2026-12-02](digest-2026-12-02.md)
 - [2026-12-01](digest-2026-12-01.md)
 - [2026-11-30](digest-2026-11-30.md)
