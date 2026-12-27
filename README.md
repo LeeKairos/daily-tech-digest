@@ -6,7 +6,6 @@ A daily tech briefing in Chinese: 120 items in 12 sections every morning, each l
 
 ## 这是什么
 
-- [2026-12-27](digest-2026-12-27.md)
 - **内容**：全球与国内热点、GitHub 趋势项目、技术动态、AI 论文、安全漏洞、云厂商、数据库、Product Hunt 新工具、必读好文、投资财经、招聘动态。
 - **语言**：中文编写，英文标题、人名、产品名保留原文。
 - **链接规则**：每条必带原始出处链接（原文、官方公告、论文页、仓库、职位页），不链聚合页和搜索结果页。
@@ -47,6 +46,7 @@ A daily tech briefing in Chinese: 120 items in 12 sections every morning, each l
 
 ## 往期简报
 
+- [2026-12-27](digest-2026-12-27.md)
 - [2026-12-26](digest-2026-12-26.md)
 - [2026-12-24](digest-2026-12-24.md)
 - [2026-12-23](digest-2026-12-23.md)
